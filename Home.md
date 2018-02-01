@@ -1,3 +1,7 @@
+# Docker notes
+
+***
+
 ## Docker daemon ##
 
 reload config file (daemon.json) :
