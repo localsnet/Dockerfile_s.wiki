@@ -5,7 +5,7 @@
 ## Docker daemon ##
 
 reload config file (daemon.json) :
-`kill -1 `pgrep dockerd``
+`kill -1 `pgrep dockerd```
 
 restart
 `sudo systemctl restart docker`
