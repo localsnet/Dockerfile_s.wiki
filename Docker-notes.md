@@ -1,10 +1,10 @@
-##Docker daemon##
+## Docker daemon ##
 
 reload config file (daemon.json) :
-kill -1 `pgrep dockerd`
+`kill -1 `pgrep dockerd``
 
 restart
-sudo systemctl restart docker
+`sudo systemctl restart docker`
 
 ######################################################################################
 Docker
@@ -71,13 +71,13 @@ docker image rm `docker images | grep none | awk '{print $3}'`
 
   Save on host a /Load on host b:
 
-docker save mattermostdocker_web | bzip2 | pv | ssh serj@172.21.16.172 'bunzip2 | docker load'
+docker save mattermostdocker_web | bzip2 | pv | ssh user@172.21.16.172 'bunzip2 | docker load'
 
 Detach but don't stop container (works in some modes)
 
 You can detach from a container and leave it running using the CTRL-p CTRL-q key sequence.
 
-##Attach/Detach##
+## Attach/Detach ##
 
 attach
 Detach will not work if it run without -i
